@@ -43,17 +43,15 @@
           <h3>Komodo Health</h3>
           <span class="meta">Jun 2023 – present</span>
         </header>
-        <div class="meta">Senior Cloud Security Engineer</div>
+        <div class="meta">Senior Security Engineer</div>
         <ul>
-          <li>Turned a year-old vulnerability backlog into a steady flow: closed 700+ findings in four months (about 40 a week) across dependency, container, infrastructure-as-code and cloud-posture scans, with new findings now usually fixed within days of detection. Every live finding is either fixed or formally risk-accepted by a person, based on documented reachability, exploitability and production-exposure analysis.</li>
-          <li>Built an AI-agent workflow that triages, investigates and remediates security findings end to end, with dedicated triage, investigation and remediation agents working the backlog in parallel and handing off to a human only when a decision needs one.</li>
-          <li>Built a security metrics dashboard for engineering and leadership that syncs findings from Snyk and Linear to report mean time to remediate, SLA adherence, open findings by severity and scan coverage per application, plus per-product threat-model status.</li>
+          <li>Led a company-wide vulnerability remediation program across 9,000+ tracked findings, closing 3,000+ in eight weeks (1,300+ in the peak week) across dependency, container, IaC and cloud-posture scans. Every remaining finding is either fixed or formally risk-accepted after documented reachability and exploitability analysis.</li>
+          <li>Built and run a fleet of AI security agents on an isolated server, each with its own scoped identity and least-privilege credentials, that triage, investigate and fix vulnerabilities, review pull requests for authentication, tenant-isolation and injection bugs, and handle SIEM alerts. They escalate to a human only for decisions. Packaged the same skills as a Claude Code plugin, so developers' coding agents scan their own changes.</li>
+          <li>Built a security metrics hub with per-application scorecards (time to remediate, SLA adherence, open findings by severity, scan coverage), and led an agent-driven threat-modeling program (STRIDE, plus MAESTRO for AI systems) covering 12+ services, including AI agent runtimes and MCP gateways.</li>
+          <li>Had the agents run their own retrospectives: they mine past sessions for friction, find recurring failures and false positives, and raise pull requests to fix them, including tuning SIEM detections to improve signal-to-noise.</li>
           <li>Designed and maintain a reusable GitHub Actions security workflow adopted across the company's product repositories, covering SAST, SCA, container, IaC (Terraform, OpenTofu, Helm, Kustomize), secret scanning with four detection engines, and workflow linting (zizmor, actionlint). Findings appear as inline PR comments via reviewdog, and scans run only when relevant files change.</li>
           <li>Launched a hardened, minimal container base-image program on Wolfi (apko, melange) for Python and JavaScript: signed, digest-pinned images rebuilt on a schedule and promoted only at zero known vulnerabilities.</li>
-          <li>Built an agent-driven continuous threat-modeling pipeline (STRIDE, plus MAESTRO for AI systems) with SARIF as the source of truth, and threat-modeled 15+ services, including AI agent runtimes, MCP gateways and sandboxed code-execution services.</li>
-          <li>Created AI agent skills for pull-request security review that catch broken authentication and authorization, tenant-isolation and injection bugs, verify each finding before posting, and publish results as inline review comments and SARIF.</li>
-          <li>Packaged security skills and scanning hooks into a Claude Code plugin, so developers' AI coding agents scan their own changes as they write them.</li>
-          <li>Cut the noise from automated dependency-fix pull requests by replacing per-finding fix PRs with grouped, cooldown-gated Dependabot updates.</li>
+          <li>Put AI agents in charge of the dependency and security fix pull-request queue across hundreds of repositories: they review each PR and merge only those that pass every gate (green CI, all review threads resolved, a passing security review), and fix or escalate the rest.</li>
         </ul>
       </div>
 
